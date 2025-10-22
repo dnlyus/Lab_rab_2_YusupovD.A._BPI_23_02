@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\task1calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:task1calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\task5calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:task5calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\task2calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:task2calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\task4calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:task4calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\task3calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{263194E9-F386-4131-BCAE-21D02B5C2ADF}|Lab_rab_2_YusupovD.A._BPI_23_02_zero2.csproj|solutionrelative:task3calculation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Task5Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task5Calculation.cs",
+              "RelativeDocumentMoniker": "Task5Calculation.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task5Calculation.cs",
+              "RelativeToolTip": "Task5Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:41:54.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Task4Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task4Calculation.cs",
+              "RelativeDocumentMoniker": "Task4Calculation.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task4Calculation.cs",
+              "RelativeToolTip": "Task4Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:41:17.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Task3Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task3Calculation.cs",
+              "RelativeDocumentMoniker": "Task3Calculation.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task3Calculation.cs",
+              "RelativeToolTip": "Task3Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:40:50.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Task2Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task2Calculation.cs",
+              "RelativeDocumentMoniker": "Task2Calculation.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task2Calculation.cs",
+              "RelativeToolTip": "Task2Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:40:12.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Task1Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task1Calculation.cs",
+              "RelativeDocumentMoniker": "Task1Calculation.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Task1Calculation.cs",
+              "RelativeToolTip": "Task1Calculation.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:38:19.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Calculation.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Calculation.cs",
+              "RelativeDocumentMoniker": "Calculation.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Calculation.cs",
+              "RelativeToolTip": "Calculation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:37:40.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T11:35:11.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\danil\\source\\repos\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\Lab_rab_2_YusupovD.A._BPI_23_02_zero2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwDMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:35:10.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
